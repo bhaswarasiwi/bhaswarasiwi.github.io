@@ -5,25 +5,26 @@ import { EDUCATION, EXPERIENCES, PROFILE, SKILL_GROUPS } from '../data/portfolio
 
 const EASE_SILK = [0.16, 1, 0.3, 1] as const;
 
-type SkillFilter = 'all' | 'qa' | 'automation-ai' | 'tools-dev';
+type SkillFilter = 'all' | 'qa' | 'automation-ai' | 'tools-dev' | 'leadership';
 
 const FILTER_TABS: { id: SkillFilter; label: string }[] = [
   { id: 'all', label: 'All' },
-  { id: 'qa', label: 'QA & Testing' },
-  { id: 'automation-ai', label: 'Automation, Skills & AI' },
-  { id: 'tools-dev', label: 'Tools & Dev' },
+  { id: 'qa', label: 'QA & Shift-Left' },
+  { id: 'automation-ai', label: 'Automation, Audits & AI' },
+  { id: 'tools-dev', label: 'DevTools & Stack' },
+  { id: 'leadership', label: 'Ownership & Soft Skills' },
 ];
 
 const EXPERIENCE_LEAD_LABELS: Record<string, string[]> = {
   '24slides': [
-    'Test Strategy & Documentation',
-    'Full-Layer QA & API Validation',
+    'Shift-Left & Gap Analysis',
+    'High-Volume Test Execution',
     'End-to-End Bug Management & RCA',
-    'Cross-Functional Collaboration',
+    'Stakeholder & Risk Alignment',
     'Agile SDLC & STLC Governance',
-    'Exploratory Security QA',
-    'Playwright Automation & Agentic AI',
-    'QA Mentorship & Knowledge Sharing',
+    'Exploratory Security Audits',
+    'Playwright & Governed AI QA',
+    'QA Mentorship & Leadership',
   ],
 };
 

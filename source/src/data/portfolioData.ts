@@ -29,29 +29,25 @@ export interface ExperienceItem {
 
 export interface SkillGroup {
   id: string;
-  category: 'qa' | 'automation-ai' | 'tools-dev';
+  category: 'qa' | 'automation-ai' | 'tools-dev' | 'leadership';
   title: string;
   items: string;
 }
 
-export interface ArchitecturePillar {
-  id: string;
+export interface PhilosophyPillar {
   index: string;
-  label: string;
   title: string;
-  subtitle: string;
-  description: string;
-  specs: { label: string; detail: string }[];
+  detail: string;
 }
 
 export const PROFILE = {
   name: 'Dyan Bentar Bhaswara Siwi',
   brand: 'Dyan Bhaswara',
   role: 'QA Engineer & SDET',
-  headline: 'QA Engineer & SDET — Bug Management, AI Workflow Automation, Agent Skills & MCP',
+  headline: 'QA Engineer & SDET — Bug Management, Shift-Left Analysis, AI Workflow Automation & MCP',
   experienceYears: '5+ Years Experience',
   location: 'Malang, East Java, Indonesia',
-  positioning: 'Quality Engineering, SDET, AI Workflow Automation & Web Audits',
+  positioning: 'Quality Engineering, SDET, Shift-Left Analysis, AI Workflow Automation & Web Audits',
   phone: '+62 851-1704-4021',
   phoneHref: 'tel:+6285117044021',
   email: 'bhaswarasiwi@gmail.com',
@@ -59,78 +55,40 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/dyanbentarbhaswarasiwi',
   githubLabel: 'github.com/bhaswarasiwi',
   githubUrl: 'https://github.com/bhaswarasiwi',
-  lead: 'Quality-first engineer with 5+ years of experience executing tens of thousands of test scenarios, managing thousands of structured test cases, and owning end-to-end bug management (triage, RCA, and release risk mitigation) — alongside building AI workflow automation, deterministic QA Agent Skills (qa-gate-kit), MCP tooling, and high-reliability web applications.',
+  lead: 'Quality-first engineer with 5+ years of experience executing tens of thousands of test scenarios, managing thousands of structured test cases, performing shift-left business & gap analysis, and owning end-to-end bug management (triage, RCA, and risk mitigation) — alongside building AI workflow automation, deterministic QA Agent Skills (qa-gate-kit), MCP tooling, and audited web platforms.',
 };
 
 export const METRICS: MetricItem[] = [
   { value: '5+ Years', label: 'Quality Engineering & Full-Stack Web Delivery' },
   { value: '10,000+', label: 'Test Scenarios Executed & Thousands Managed' },
-  { value: 'End-to-End', label: 'Bug Management, RCA & Release Risk Control' },
-  { value: 'AI + MCP', label: 'AI Workflow Automation & QA Guardrails' },
-];
-
-export const ARCHITECTURE_PILLARS: ArchitecturePillar[] = [
-  {
-    id: 'qa-gate',
-    index: '01',
-    label: 'Guardrails',
-    title: 'qa-gate-kit (qa-gaterail)',
-    subtitle: 'Deterministic QA Agent Skill & Zero-LLM CLI Engine',
-    description:
-      'Enforces 9 deterministic quality gate categories for AI coding agents while keeping context overhead around 240 tokens/turn and 0 model tokens during gate execution.',
-    specs: [
-      { label: 'Rule Scope', detail: 'Test integrity (.skip/assertions), secrets, CVEs, CI gates' },
-      { label: 'IDE Adapters', detail: 'Claude Code, Antigravity, OpenCode, Cursor, Cline' },
-      { label: 'Verification', detail: 'Zero-dependency Node.js CLI verified by 86 automated tests' },
-    ],
-  },
-  {
-    id: 'mcp-agent',
-    index: '02',
-    label: 'Agentic R&D',
-    title: 'Test Management via AI & MCP',
-    subtitle: 'Model Context Protocol Tooling for QA Operations',
-    description:
-      'Architecting structured MCP servers so AI agents interact deterministically with large-scale test plans, execution logs, defect triage, and Root Cause Analysis workflows.',
-    specs: [
-      { label: 'Protocol', detail: 'Deterministic MCP tool interfaces & schema validation' },
-      { label: 'Coverage', detail: 'Requirement-to-test-case drafting & edge-case discovery' },
-      { label: 'Governance', detail: 'Human-in-the-loop quality gates for release readiness' },
-    ],
-  },
-  {
-    id: 'playwright',
-    index: '03',
-    label: 'Automation',
-    title: 'Playwright E2E & CI/CD',
-    subtitle: 'Cross-Browser Regression & API Validation',
-    description:
-      'Building repeatable Playwright end-to-end suites integrated with GitHub Actions pipelines alongside comprehensive Postman API verification pre- and post-deployment.',
-    specs: [
-      { label: 'E2E & Regression', detail: 'Cross-browser Playwright suites in GitHub Actions' },
-      { label: 'API Layer', detail: 'Postman contract, payload, and integration verification' },
-      { label: 'Observability', detail: 'Grafana, Sentry, OpenSearch, and Jira RCA tracking' },
-    ],
-  },
-  {
-    id: 'security',
-    index: '04',
-    label: 'Security & Web Audits',
-    title: 'OWASP WSTG & Quality Audits',
-    subtitle: 'Pre-Release Security, Performance & Web Delivery',
-    description:
-      'Combining exploratory security audits using Burp Suite and CAIDO with OWASP WSTG scanning, Core Web Vitals optimization, and AI-assisted triage to prevent production risk.',
-    specs: [
-      { label: 'Manual Audits', detail: 'Burp Suite & CAIDO pre-release security checks' },
-      { label: 'Scanner Tooling', detail: 'OWASP WSTG checks paired with Python AI triage' },
-      { label: 'Defect Lifecycle', detail: 'Impact assessment, temporary workarounds & fixes' },
-    ],
-  },
+  { value: 'End-to-End', label: 'Bug Management, Shift-Left & Release Control' },
+  { value: 'AI + MCP', label: 'Governed AI Workflows & Deterministic Skills' },
 ];
 
 export const SUMMARY_PARAGRAPHS: string[] = [
-  'Quality Assurance Engineer and SDET practitioner with 5+ years of experience safeguarding software reliability and release predictability across web, API, and integration layers. Proven track record designing and managing thousands of structured test cases, executing tens of thousands of functional, regression, UAT, and exploratory scenarios, and owning end-to-end bug management—from reproduction and severity triage to Root Cause Analysis (RCA) and temporary workaround strategies that protect business continuity.',
-  'Combining a background in full-stack engineering and UI/UX architecture with modern AI workflow automation, builds and audits production web platforms with strong security and Core Web Vitals standards while engineering deterministic QA Agent Skills (qa-gate-kit), Playwright CI/CD pipelines, and Model Context Protocol (MCP) test management systems that help engineering teams ship faster with measurable quality.',
+  'Quality Assurance Engineer and SDET practitioner with 5+ years of experience safeguarding software reliability and release predictability across web, API, and integration layers. Proven track record in shift-left business requirement analysis—auditing specification and edge-case gaps before development starts—alongside managing thousands of structured test cases, executing tens of thousands of functional, regression, integration, and exploratory scenarios, and owning end-to-end bug management (reproduction, severity triage, Root Cause Analysis, and workaround mitigation).',
+  'Combining full-stack engineering and UI/UX foundations with Browser DevTools debugging, Playwright CI/CD automation, and pre-release security audits (Burp Suite, CAIDO, OWASP WSTG). Approaches AI as a disciplined engineering collaborator—not a replacement for human judgment—using AI to sharpen analytical accuracy and build deterministic libraries and guardrails (qa-gate-kit, MCP test management workflows) while maintaining strict human control over architecture, boundaries, and resource governance.',
+];
+
+export const OPERATING_PHILOSOPHY: PhilosophyPillar[] = [
+  {
+    index: '01',
+    title: 'Controlled Quality & Shift-Left Mitigation',
+    detail:
+      'Effective QA begins before code is written: analyzing business needs, spotting requirement and edge-case gaps early, understanding implementation boundaries, and preparing mitigations so releases remain controlled and predictable.',
+  },
+  {
+    index: '02',
+    title: 'AI as a Collaborator, Human Judgment in Control',
+    detail:
+      'AI does not replace engineering judgment—it sharpens analysis, increases accuracy, and enables an individual engineer to build deterministic skills and libraries once difficult to create solo, while humans govern architecture and quality decisions.',
+  },
+  {
+    index: '03',
+    title: 'Deterministic Guardrails Over Blind Delegation',
+    detail:
+      'Rather than delegating everything blindly to LLMs, every AI workflow is bounded by deterministic checks, clear resource ownership, and verifiable test evidence so systems remain trustworthy in production.',
+  },
 ];
 
 export const PROJECTS: ProjectItem[] = [
@@ -203,14 +161,14 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Nov 2021 – Present',
     current: true,
     highlights: [
-      'Design, govern, and maintain thousands of structured test cases and test plans aligned with product requirements across Frontend, Backend, API, and Integration layers.',
-      'Execute tens of thousands of functional, regression, exploratory, and UAT scenarios across release cycles, including cross-browser and Postman API validation pre- and post-deployment.',
-      'Own end-to-end bug management in Jira: reproduce and log defects, lead severity/business-impact triage, conduct Root Cause Analysis (RCA), and propose temporary workarounds alongside permanent fixes.',
-      'Partner with Engineering Leads, Product Owners, and Business Analysts to align resolution priorities, reduce release risk, and accelerate production sign-off.',
-      'Embed quality standards across Agile SDLC and STLC ceremonies (sprint planning, backlog grooming, and release readiness reviews).',
-      'Conduct pre-release exploratory security audits (Burp Suite, CAIDO) as an added safeguard against application vulnerabilities.',
-      'Expand automated regression coverage using Playwright and architect AI-assisted QA workflows to scale team testing capacity.',
-      'Mentor and onboard QA engineers while leading internal knowledge-sharing sessions on testing strategy, bug management, and quality best practices.',
+      'Partner in shift-left business & requirement analysis: audit product specifications, acceptance criteria, and edge-case gaps before development to align implementation boundaries and prepare risk mitigations.',
+      'Design, govern, and maintain thousands of structured test cases while executing tens of thousands of functional, smoke, regression, integration, and exploratory scenarios across Frontend, Backend, API, and Browser DevTools layers.',
+      'Own end-to-end bug management in Jira: reproduce and isolate issues via Network/Console/Sentry logs, lead severity/business-impact triage, conduct Root Cause Analysis (RCA), and propose temporary workarounds alongside permanent fixes.',
+      'Collaborate closely with Engineering Leads, Product Owners, and Business Analysts to align fix priorities, reduce release risk, and govern production readiness.',
+      'Uphold quality gates throughout Agile SDLC and STLC ceremonies (sprint planning, backlog grooming, and release verification).',
+      'Conduct pre-release exploratory security audits (Burp Suite, CAIDO) as an added layer of defense against application vulnerabilities.',
+      'Expand automated regression coverage using Playwright and design governed AI-assisted QA workflows to multiply testing accuracy and throughput.',
+      'Mentor and onboard QA engineers while leading internal knowledge-sharing sessions on test design, bug management, and engineering quality practices.',
     ],
   },
   {
@@ -257,44 +215,60 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    id: 'manual-functional',
+    id: 'manual-test-design',
     category: 'qa',
-    title: 'Quality Engineering & Large-Scale Test Management',
+    title: 'Manual Testing & Scenario Design Depth',
     items:
-      'Large-Scale Test Suite Management (1,000+ Cases), High-Volume Scenario Execution (10,000+), Test Strategy & Test Plans, Functional Testing, Regression Testing, User Acceptance Testing (UAT), Exploratory Testing, Cross-Browser Testing',
+      'Large-Scale Test Suite Management (1,000+ Cases), High-Volume Scenario Execution (10,000+), Test Case Design (Equivalence Partitioning, Boundary Value Analysis, Decision Tables, State Transition), Functional Testing, Smoke & Sanity Testing, Regression Testing, Integration Testing, Exploratory & Session-Based Testing, Negative & Edge-Case Testing, Cross-Browser & Responsive Testing',
   },
   {
-    id: 'qa-process',
+    id: 'shift-left-bug-mgmt',
     category: 'qa',
-    title: 'Bug Management & Release Governance',
+    title: 'Shift-Left Business Analysis & Bug Management',
     items:
-      'End-to-End Bug Management, Defect Triage & Severity Prioritization, Root Cause Analysis (RCA), Workaround & Risk Mitigation, Release Sign-Off, SDLC, STLC, Agile/Scrum, Risk-Based Testing, BDD/Gherkin',
+      'Shift-Left Requirement & Gap Auditing, Business Requirement Analysis for Development Readiness, Acceptance Criteria & Edge-Case Review, End-to-End Bug Management, Defect Reproduction & Severity/Priority Triage, Root Cause Analysis (RCA), Workaround & Release Risk Mitigation, Release Sign-Off, SDLC / STLC, Agile / Scrum, Risk-Based Testing, BDD / Gherkin',
   },
   {
-    id: 'automation-security',
+    id: 'sdet-api-automation',
     category: 'automation-ai',
-    title: 'SDET, Automation & Security Audits',
+    title: 'SDET, Test Automation & API Engineering',
     items:
-      'Playwright Test Automation, API Testing (Postman), GitHub Actions CI/CD, Security Audits (Burp Suite, CAIDO, OWASP WSTG), Performance Testing (JMeter), Core Web Vitals Audits, Test Integrity Guardrails',
+      'Playwright (E2E Automation, Page Object Model, Locators & Assertions, Test Fixtures, Trace Viewer), REST API Testing & Contract Validation (Postman Collections, Pre-Request & Assertion Scripts, HTTP Status/Auth/Payload Checks, cURL), GitHub Actions CI/CD Quality Gates, Flaky Test Diagnosis & Reporting, Performance Testing (JMeter)',
+  },
+  {
+    id: 'security-web-audits',
+    category: 'automation-ai',
+    title: 'Security & Web Quality Audits',
+    items:
+      'Pre-Release Exploratory Security Audits (Burp Suite, CAIDO), OWASP WSTG Methodology, Request/Response Interception & Auth Edge-Case Probing, Core Web Vitals & Lighthouse Performance Audits, Technical SEO & Accessibility Consistency Checks',
   },
   {
     id: 'ai-agents-mcp',
     category: 'automation-ai',
     title: 'AI Workflow Automation, Agent Skills & MCP',
     items:
-      'AI Workflow Automation, Agent Skills (SKILL.md & Evals), Deterministic Quality Gates (qa-gate-kit), Multi-IDE Agent Hooks (Claude Code, Antigravity, OpenCode, Cursor, Cline), Model Context Protocol (MCP), AI-Assisted Test Management, LLM-Based Triage & Prompt Engineering',
+      'AI Workflow Automation, Deterministic Agent Skills (SKILL.md & Behavioral Evals), Zero-LLM Quality Guardrails (qa-gate-kit), Multi-IDE Agent Hooks (Claude Code, Antigravity, OpenCode, Cursor, Cline), Model Context Protocol (MCP), AI-Assisted Test Management & Defect Triage, Human-in-the-Loop AI Governance, Prompt Engineering',
   },
   {
-    id: 'tools-observability',
+    id: 'devtools-observability',
     category: 'tools-dev',
-    title: 'Observability & Delivery Tooling',
-    items: 'Jira, Linear, ClickUp, Git/GitHub, Grafana, Sentry, OpenSearch',
+    title: 'Browser DevTools, Observability & Debugging',
+    items:
+      'Chrome / Edge DevTools (Network Inspector, XHR/Fetch & Payload Debugging, Console Error Triage, Application Storage/Cookies/JWT Inspection, DOM/CSS Layout & Performance Profiling, HAR Trace Analysis), Error & Log Correlation (Grafana, Sentry, OpenSearch), SQL Data & Backend State Verification, Linux / CLI',
   },
   {
-    id: 'dev-design',
+    id: 'tooling-fullstack',
     category: 'tools-dev',
-    title: 'Web Delivery, Full-Stack & Architecture',
-    items: 'End-to-End Web Application Delivery, Python, TypeScript, JavaScript, Node.js, React, PHP, Laravel, CodeIgniter, SQL, Linux/CLI, Figma, WordPress',
+    title: 'Delivery Tooling & Web Engineering Stack',
+    items:
+      'Jira, Linear, ClickUp, Git / GitHub (Branching, PR & CI Reviews), End-to-End Web Application Delivery, TypeScript, JavaScript, Python, Node.js, React, PHP, Laravel, CodeIgniter, Figma, WordPress',
+  },
+  {
+    id: 'leadership-soft-skills',
+    category: 'leadership',
+    title: 'Engineering Ownership & Soft Skills',
+    items:
+      'Analytical Root-Cause Thinking, Implementation Boundary Awareness & Proactive Mitigation, Cross-Functional Stakeholder Alignment (Product, Engineering, QA), Clear Defect Impact & Risk Communication, QA Mentorship & Onboarding, Structured Documentation & Knowledge Sharing, Ownership Under Release Pressure, Continuous Learning Mindset',
   },
 ];
 

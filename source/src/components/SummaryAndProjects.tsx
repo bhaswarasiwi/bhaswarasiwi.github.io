@@ -1,13 +1,13 @@
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
-import { PROJECTS, SUMMARY_PARAGRAPHS } from '../data/portfolioData';
+import { OPERATING_PHILOSOPHY, PROJECTS, SUMMARY_PARAGRAPHS } from '../data/portfolioData';
 
 const EASE_SILK = [0.16, 1, 0.3, 1] as const;
 
 export function SummaryAndProjects() {
   return (
     <>
-      {/* Professional Summary — Unboxed Editorial Spread */}
+      {/* Professional Summary & Operating Philosophy — Unboxed Editorial Spread */}
       <motion.section
         id="summary"
         initial={{ opacity: 0, y: 18 }}
@@ -25,7 +25,7 @@ export function SummaryAndProjects() {
               Professional Summary
             </h2>
             <p className="font-editorial italic text-lg text-[#5e554b] dark:text-[#b7aba0] mt-2.5 leading-snug">
-              Aligning large-scale test governance and end-to-end bug management with AI workflow automation.
+              Aligning shift-left business analysis, large-scale test governance, and bug management with governed AI automation.
             </p>
           </div>
 
@@ -33,6 +33,28 @@ export function SummaryAndProjects() {
             {SUMMARY_PARAGRAPHS.map((paragraph, index) => (
               <p key={index}>{paragraph}</p>
             ))}
+
+            {/* Concise Operating & AI Governance Perspective */}
+            <div className="pt-6 mt-6 border-t border-[#e4dcd0] dark:border-[#2a241f]">
+              <p className="text-xs font-medium uppercase tracking-wider text-[#7a4e2d] dark:text-[#d4a373] mb-5">
+                Engineering Perspective &amp; AI Governance
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                {OPERATING_PHILOSOPHY.map((pillar) => (
+                  <div key={pillar.index} className="space-y-1.5">
+                    <div className="font-mono text-xs tabular-nums text-[#96897b]">
+                      {pillar.index}
+                    </div>
+                    <h3 className="text-sm font-semibold text-[#1f1b18] dark:text-[#f3ede4] leading-snug">
+                      {pillar.title}
+                    </h3>
+                    <p className="text-xs sm:text-[13px] leading-relaxed text-[#5e554b] dark:text-[#b7aba0]">
+                      {pillar.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </motion.section>
