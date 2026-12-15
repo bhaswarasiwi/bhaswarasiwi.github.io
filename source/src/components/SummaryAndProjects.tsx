@@ -25,7 +25,7 @@ export function SummaryAndProjects() {
               Professional Summary
             </h2>
             <p className="font-editorial italic text-lg text-[#5e554b] dark:text-[#b7aba0] mt-2.5 leading-snug">
-              Bridging hands-on manual craft with deterministic AI guardrails.
+              Aligning large-scale test governance and end-to-end bug management with AI workflow automation.
             </p>
           </div>
 
@@ -63,7 +63,7 @@ export function ProjectsSection() {
         </div>
         <div className="lg:col-span-8 flex items-end">
           <p className="text-sm sm:text-base leading-relaxed text-[#5e554b] dark:text-[#b7aba0] max-w-2xl">
-            Combining deterministic QA guardrails, Playwright regression automation, and active R&amp;D in AI Agents &amp; Model Context Protocol (MCP).
+            Combining deterministic QA guardrails, Playwright CI/CD automation, security auditing, and AI Agent &amp; Model Context Protocol (MCP) workflow engineering.
           </p>
         </div>
       </motion.div>

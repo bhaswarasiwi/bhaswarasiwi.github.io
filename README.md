@@ -43,7 +43,7 @@ git init
 git add .
 git commit -m "feat: deploy redesigned editorial & ATS portfolio"
 git branch -M main
-git remote add origin https://github.com/bhaswarasiwi/dyanbentarbhaswarasiwi.github.io.git
+git remote add origin https://github.com/bhaswarasiwi/bhaswarasiwi.github.io.git
 git push -u origin main
 ```
 
@@ -51,4 +51,4 @@ Then in GitHub **Settings → Pages**:
 - **Source:** `Deploy from a branch`
 - **Branch:** `main` / `(root)`
 
-> **URL Note:** Under GitHub account `bhaswarasiwi`, repo `dyanbentarbhaswarasiwi.github.io` deploys to `https://bhaswarasiwi.github.io/dyanbentarbhaswarasiwi.github.io/`. Rename the repo to `bhaswarasiwi.github.io` if you want it at `https://bhaswarasiwi.github.io/`.
+Live site: `https://bhaswarasiwi.github.io/`

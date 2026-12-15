@@ -58,7 +58,7 @@ export function HeroSection({
           <span aria-hidden="true" className="mx-1.5">
             &middot;
           </span>{' '}
-          {PROFILE.availability}
+          {PROFILE.positioning}
         </p>
 
         <div className="flex items-center gap-3">
@@ -133,7 +133,7 @@ export function HeroSection({
           <span aria-hidden="true" className="mx-1.5 text-[#a69a8d]">
             &middot;
           </span>{' '}
-          Manual, Automation, Agent Skills &amp; MCP
+          Bug Management, AI Workflow Automation &amp; Web Audits
         </motion.p>
 
         <h1 className="text-[2.75rem] sm:text-6xl lg:text-[4.5rem] font-semibold tracking-tight text-[#1f1b18] dark:text-[#f3ede4] leading-[1.04] text-balance">
@@ -168,7 +168,7 @@ export function HeroSection({
           transition={{ duration: 0.6, delay: 0.2, ease: EASE_SILK }}
           className="font-editorial italic text-xl sm:text-2xl text-[#4d443b] dark:text-[#d5cabd] mt-6 leading-snug text-balance max-w-2xl"
         >
-          Engineering calm, deterministic release quality across modern web, API, security &amp; AI agent workflows.
+          Protecting release velocity and product reliability through large-scale test governance, end-to-end bug management, and AI-driven quality automation.
         </motion.p>
 
         {/* Zero-layout-shift typewriter lead paragraph */}

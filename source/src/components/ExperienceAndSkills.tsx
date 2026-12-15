@@ -50,7 +50,7 @@ export function ExperienceSection() {
         </div>
         <div className="lg:col-span-8 flex items-end">
           <p className="font-editorial italic text-lg text-[#5e554b] dark:text-[#b7aba0]">
-            5+ years spanning QA ownership, full-stack engineering, UI/UX design, and mentoring cross-functional product teams.
+            5+ years spanning large-scale test governance, end-to-end bug management, full-stack web delivery, technical auditing, and QA mentorship.
           </p>
         </div>
       </motion.div>
@@ -153,7 +153,7 @@ export function SkillsAndContactSection() {
               Technical Skills
             </h2>
             <p className="mt-2 text-sm text-[#5e554b] dark:text-[#b7aba0]">
-              Filter by engineering layer—structured cleanly for both human review and ATS parsers.
+              Structured across quality engineering, SDET automation, AI workflows, and web delivery—optimized for executive, technical, and ATS/LLM readability.
             </p>
           </div>
 
@@ -277,8 +277,9 @@ export function SkillsAndContactSection() {
               together.
             </h2>
             <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#4d443b] dark:text-[#c9beb2]">
-              Open to <strong>QA Engineer</strong> and <strong>SDET</strong> roles (remote or on-site), as well as
-              discussions around quality engineering, Playwright automation, deterministic Agent Skills, and AI Agent / MCP testing workflows.
+              Available for technical discussions, quality audits, and engineering collaboration around large-scale test
+              governance, end-to-end bug management, SDET/Playwright automation, AI workflow automation, deterministic Agent
+              Skills, Model Context Protocol (MCP), and production web delivery.
             </p>
           </div>
 
