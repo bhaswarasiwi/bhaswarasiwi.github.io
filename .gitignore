@@ -1,0 +1,26 @@
+# Exclude personal source PDFs (contain private contact/address details)
+Profile.pdf
+Dyan_Bentar_Bhaswara_Siwi_Resume.pdf
+*.pdf
+
+# Exclude local redesign archive
+dyan-portfolio-redesign.zip
+*.zip
+
+# Source build & dependencies
+source/node_modules/
+source/dist/
+source/build/
+source/coverage/
+.env*
+!.env.example
+
+# OS, Editor & Temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log
+.vscode/
+.idea/
+node_modules/
